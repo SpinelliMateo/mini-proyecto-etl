@@ -1,0 +1,22 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+
+# Credenciales y tokens (NUNCA subir)
+*.env
+credentials.json
+*token*
+*secret*
+
+# Backups de SQL Server
+*.bak
+*.mdf
+*.ldf
+
+# Logs
+*.log
